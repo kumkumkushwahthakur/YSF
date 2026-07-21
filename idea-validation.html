@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SparkPath | AI Idea Validation</title>
+
+<link rel="stylesheet" href="idea-validation.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+
+<i class="fa-solid fa-bolt"></i>
+SparkPath
+
+</div>
+
+
+<nav>
+
+<a href="index.html">
+Home
+</a>
+
+<a href="dashboard.html">
+Dashboard
+</a>
+
+<a class="active">
+AI Validator
+</a>
+
+<a href="community.html">
+Community
+</a>
+
+</nav>
+
+</header>
+
+
+
+
+
+<main>
+
+
+<section class="hero">
+
+
+<span>
+🤖 AI Startup Idea Validator
+</span>
+
+
+<h1>
+Test Your Startup Idea Before You Build
+</h1>
+
+
+<p>
+Use AI to analyze market potential, competition,
+customer demand and startup opportunities.
+</p>
+
+
+</section>
+
+
+
+
+
+
+<section class="validator-box">
+
+
+<h2>
+
+Enter Your Startup Idea
+
+</h2>
+
+
+<textarea 
+id="ideaInput"
+placeholder="Example: An AI platform that helps students learn entrepreneurship...">
+</textarea>
+
+
+
+<button id="analyzeBtn">
+
+<i class="fa-solid fa-wand-magic-sparkles"></i>
+
+Analyze With AI
+
+</button>
+
+
+
+<div id="loading">
+
+
+<i class="fa-solid fa-spinner fa-spin"></i>
+
+AI is analyzing your idea...
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="result" id="result">
+
+
+<h2>
+AI Validation Report
+</h2>
+
+
+
+<div class="score-grid">
+
+
+<div class="score-card">
+
+<i class="fa-solid fa-chart-line"></i>
+
+<h3>
+Market Demand
+</h3>
+
+<h1>
+85%
+</h1>
+
+</div>
+
+
+
+<div class="score-card">
+
+<i class="fa-solid fa-users"></i>
+
+<h3>
+Customer Interest
+</h3>
+
+<h1>
+90%
+</h1>
+
+</div>
+
+
+
+<div class="score-card">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+<h3>
+Competition Risk
+</h3>
+
+<h1>
+35%
+</h1>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="analysis">
+
+
+<h2>
+AI Recommendation
+</h2>
+
+
+<p id="recommendation">
+
+Your startup idea shows strong potential.
+Focus on validating customer needs and building an MVP.
+
+</p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+</main>
+
+
+
+<script src="idea-validation.js"></script>
+
+
+</body>
+
+</html>
